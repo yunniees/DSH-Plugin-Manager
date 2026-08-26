@@ -1,6 +1,6 @@
 {
   "name": "@dsh-external/dsh-plugin-manager",
-  "version": "0.1.0",
+  "version": "1.0.1",
   "description": "DeepSeek Harness 插件管理：清单 / 独立启停 / AI 自动分类（记录复用省token）/ AI 增量简介 / 损坏修复（严格核对）/ 界面翻译 / 插件市场（GitHub 浏览·无限滚动·真实安装）。Plugin manager with an in-app market.",
   "type": "module",
   "main": "./lib/index.js",
