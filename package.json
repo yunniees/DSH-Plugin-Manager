@@ -1,0 +1,80 @@
+{
+  "name": "@dsh-external/dsh-plugin-manager",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness 插件管理：清单 / 独立启停 / AI 自动分类（记录复用省token）/ AI 增量简介 / 损坏修复（严格核对）/ 界面翻译 / 插件市场（GitHub 浏览·无限滚动·真实安装）。Plugin manager with an in-app market.",
+  "type": "module",
+  "main": "./lib/index.js",
+  "types": "./lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "types": "./lib/types/client/index.d.ts",
+      "default": "./lib/client.js"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh-CN.md",
+    "ARCHITECTURE.md",
+    "docs/screenshots"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yunniees/DSH-Plugin-Manager.git"
+  },
+  "homepage": "https://github.com/yunniees/DSH-Plugin-Manager#readme",
+  "bugs": {
+    "url": "https://github.com/yunniees/DSH-Plugin-Manager/issues"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:client": "tsdown",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.client.json --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime"
+      ],
+      "platform": "web"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.0-rc",
+    "@deepseek-ai/dsh-llm": ">=0.0.1-rc <2",
+    "@deepseek-ai/dsh-app-boot": ">=0.0.1-rc <2",
+    "@deepseek-ai/dsh-home-paths": ">=0.0.1-rc <2",
+    "@deepseek-ai/dsh-client-ui-slots": ">=0.0.1-rc <2",
+    "schemastery": "^3.18.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "tsdown": "^0.22.14",
+    "@types/node": "^24.0.0",
+    "@deepseek-ai/cordis": "^4.0.1",
+    "@deepseek-ai/dsh-llm": ">=0.0.1-rc <2",
+    "@deepseek-ai/dsh-app-boot": ">=0.0.1-rc <2",
+    "@deepseek-ai/dsh-home-paths": ">=0.0.1-rc <2",
+    "schemastery": "^3.18.0"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "plugin-manager",
+    "plugin-market"
+  ],
+  "license": "MIT"
+}

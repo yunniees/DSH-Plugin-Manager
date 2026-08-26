@@ -1,0 +1,5 @@
+# dsh-plugin-manager bundle 层：插入插件管理插件。
+- insert:
+    - id: dsh-plugin-manager
+      name: '@dsh-external/dsh-plugin-manager'
+      config: {}

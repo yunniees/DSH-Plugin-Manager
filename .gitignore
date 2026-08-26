@@ -1,0 +1,18 @@
+# 依赖
+node_modules/
+
+# 构建缓存
+*.tsbuildinfo
+
+# 日志
+*.log
+npm-debug.log*
+
+# 编辑器/系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 本地装配痕迹
+*.local.yml
