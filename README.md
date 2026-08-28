@@ -21,7 +21,6 @@ A complete plugin manager for [DeepSeek Harness](https://github.com/deepseek-ai/
 | 🔗 | **One-click share & install** | Package one or many plugins/presets into a single `dshpm://` link; send it to anyone, they paste and install everything at once |
 | ⬆️ | **One-click updates** | Check and update all plugins (npm & GitHub sources) and GitHub-hosted presets in one click, with version selection when multiple tags exist |
 
-Plus: **in-app plugin market** (browse/search/sort/infinite scroll), **broken-plugin repair** with strict source verification, **preset management**, and **GitHub mirror fallback** for restricted networks (mirrors connect directly, unaffected by your proxy node).
 
 ## 📸 Screenshots
 
